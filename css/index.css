@@ -1,0 +1,59 @@
+/* CSS Document */
+body
+{
+	background-color: #066208;
+}
+#page
+{
+	width: 470px;
+	margin: 0 auto;
+}
+.card
+{
+	width: 105px;
+	height: 130px;
+	margin: 10px 0 0;
+}
+.front, .back
+{
+	text-align: center;
+	border-radius: 15px;
+	background-color: #fff;
+}
+.front img
+{
+	margin: 0;
+	border-radius: 15px;
+}
+.back
+{
+	background-color: #fff;
+}
+.back img
+{
+	margin: 0;
+	border-radius: 15px;
+}
+.player
+{
+	margin-top: 25px;
+	margin-left: 25px;
+	font-size: 1.3em;
+	font-weight: bold;
+	text-align: center;
+}
+.active
+{
+	color: #fff;
+}
+.restart
+{
+	background-color: #fff;
+	border: 3px #3f3490 solid;
+	border-radius: 15px;
+	text-align: center;
+	padding: 10px;
+	margin: 10px;
+	margin-left: 25px;
+	color: #3f3490;
+}
